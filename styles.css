@@ -12,6 +12,7 @@ body {
   align-items: center;
   justify-content: center;
   background-image: url(img/background.png);
+  min-height: 100vh;
 }
 
 /* Estilo del contenedor que engloba los elementos del temporizador */
